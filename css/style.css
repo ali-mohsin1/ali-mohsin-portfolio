@@ -1,4 +1,34 @@
-/* Noto Sans Arabic + Inter: Google Fonts, no trial-font assets required. */
+/* Local fonts: CoFo Sans Arabic + Mona Sans */
+
+@font-face {
+  font-family: "CoFo Ar";
+  src: url("../fonts/CoFoSansArabic-Book.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CoFo Ar";
+  src: url("../fonts/CoFoSansArabic-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CoFo Ar";
+  src: url("../fonts/CoFoSansArabic-Black.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mona";
+  src: url("../fonts/MonaSans-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 900;
+  font-stretch: 75% 125%;
+  font-display: swap;
+}
 
 /* ألوان الشعيرات حسب ترتيب معيار TIA-598 */
 :root{
@@ -15,8 +45,8 @@
 html[dir=ltr]{--d:1}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:var(--nav);-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--jacket);color:var(--ink);font:450 18px/1.75 "Noto Sans Arabic","Inter",system-ui,sans-serif;overflow-x:clip}
-html[lang=en] body{line-height:1.55}
+body{margin:0;background:var(--jacket);color:var(--ink);font:450 18px/1.75 "CoFo Ar",system-ui,sans-serif;overflow-x:clip}
+html[lang=en] body{font-family:"Mona",system-ui,sans-serif;line-height:1.55}
 h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -81,7 +111,7 @@ html[lang=en] .say{line-height:1.3;letter-spacing:-.015em}
 .fan li:hover,.fan li.hot{transform:translateX(calc(var(--d)*14px))}
 .fan path{fill:none;stroke-linecap:butt}
 .fan .c{transition:stroke-width .25s var(--back)}
-.fan text{font:800 25px "Inter",sans-serif;font-stretch:115%}
+.fan text{font:800 25px "Mona",sans-serif;font-stretch:115%}
 
 /* النظام */
 .system{overflow-x:clip;background:var(--f1);color:#fff;padding:clamp(72px,9vw,140px) var(--pad)}
