@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>علي محسن، حلول أعمال وOdoo</title>
+<meta name="claude:search" content="Personal portfolio of Ali Mohsin, a business solutions engineer and Odoo ERP specialist in Baghdad. Arabic by default with an English switch. Animated twelve-strand fibre cable theme on yellow: strands tangle and untangle inside his name, a cable opens into his skills, an order travels through five departments, then career route and contact links.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="علي محسن، مهندس حلول أعمال وأخصائي Odoo ERP في بغداد. تهيئة الأنظمة، أتمتة الإجراءات، وتصميم التقارير.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="علي محسن، مهندس حلول أعمال وأخصائي Odoo ERP">
+<meta property="og:description" content="تهيئة Odoo، أتمتة الإجراءات، وتصميم التقارير.">
+<meta property="og:url" content="https://ali-mohsin-portfolio.vercel.app/">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<a class="skip" href="#about" data-t="skip">تخطَّ إلى المحتوى</a>
+
+<header class="bar">
+  <a class="logo" href="#top" data-t="name">علي محسن</a>
+  <nav id="menu" aria-label="الأقسام">
+    <a href="#about" data-t="n1">المهارات</a>
+    <a href="#system" data-t="n2">كيف يعمل Odoo</a>
+    <a href="#work" data-t="n3">مجالات عملي</a>
+    <a href="#route" data-t="n4">المسيرة</a>
+    <a href="#contact" data-t="n5">تواصل معي</a>
+  </nav>
+  <button id="lang" type="button" lang="en">English</button>
+  <button id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="القائمة"><i></i><i></i></button>
+  <div class="prog" id="prog" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+
+<!-- الواجهة: الكشيدة بين حروف الاسم هي حزمة من 12 شعيرة -->
+<section class="hero" id="hero">
+  <canvas id="fibres" aria-hidden="true"></canvas>
+  <h1 id="name" aria-label="علي محسن"></h1>
+  <div class="intro">
+    <p class="role" data-t="role">مهندس حلول أعمال وأخصائي Odoo ERP في بغداد</p>
+    <p class="lead" data-t="lead">أربط المبيعات والمخزون والمشتريات والمحاسبة والموارد البشرية في نظام واحد، يناسب الطريقة التي تعمل بها شركتك فعلاً.</p>
+    <div class="acts">
+      <a class="btn solid" href="#contact" data-t="n5">تواصل معي</a>
+      <button class="btn" id="mess" type="button">بعثر الخيوط</button>
+    </div>
+  </div>
+</section>
+
+<!-- نبذة + المهارات: كيبل ينفتح إلى 12 شعيرة -->
+<section class="about" id="about">
+  <p class="say" id="say" data-t="say">بدأت بالدعم الفني، ثم أشرفت على مدّ كابلات الألياف الضوئية، واليوم أعمل على أنظمة ERP. في كل مرة كان العمل نفسه: أفهم كيف تتصل الأجزاء ببعضها، وأجد مكان الانقطاع، وأصلحه.</p>
+  <h2 data-k data-t="hSkills">اثنتا عشرة مهـارة في كـابل واحد</h2>
+  <div class="fan" id="fan">
+    <svg id="fanSvg" aria-hidden="true"></svg>
+    <ul id="skills"></ul>
+  </div>
+</section>
+
+<!-- Odoo: طلب واحد يمر على خمسة أقسام -->
+<section class="system" id="system">
+  <div class="sysHead">
+    <div>
+      <h2 data-k data-t="hSys">طلب واحد، خمـسة أقسـام</h2>
+      <p data-t="pSys">مثال توضيحي لطلب بيع يتنقل داخل الشركة. بدّل بين الحالتين وشاهد أين يتوقف.</p>
+    </div>
+    <div class="switch" role="group" aria-label="حالة الشركة">
+      <button type="button" id="swOff" aria-pressed="true" data-t="off">بلا نظام</button>
+      <button type="button" id="swOn" aria-pressed="false" data-t="on">مع Odoo</button>
+    </div>
+  </div>
+  <div class="line off" id="line">
+    <ol id="depts"></ol>
+    <div class="pkt" id="pkt" aria-hidden="true"><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- مجالات العمل -->
+<section class="work" id="work">
+  <h2 class="vh" data-t="n3">مجالات عملي</h2>
+
+  <article class="panel p1">
+    <div>
+      <h3 data-k data-t="w1h">تهيئة نظـام Odoo</h3>
+      <p data-t="w1p">أضبط دورات العمل وصلاحيات المستخدمين، وأخصّص الواجهات، وأطوّر وحدات بسيطة عندما لا يكفي الإعداد الجاهز.</p>
+    </div>
+    <svg viewBox="0 0 480 380" aria-hidden="true">
+      <rect class="w" x="16" y="16" width="448" height="348" rx="14"/>
+      <path class="n" d="M16 30a14 14 0 0 1 14-14h420a14 14 0 0 1 14 14v34H16z"/>
+      <circle class="y" cx="44" cy="40" r="8"/><circle class="a" cx="70" cy="40" r="8"/><circle class="r" cx="96" cy="40" r="8"/>
+      <rect class="s" x="40" y="88" width="188" height="70" rx="6"/>
+      <g class="swapUp"><rect class="a" x="252" y="270" width="188" height="70" rx="6"/><path class="l" d="M270 296h90M270 316h56"/></g>
+      <rect class="s" x="40" y="180" width="400" height="68" rx="6"/>
+      <path class="l" d="M58 114h96M58 134h60M58 206h210M58 226h150"/>
+      <rect class="s" x="40" y="270" width="188" height="70" rx="6"/><path class="l" d="M58 296h76M58 316h110"/>
+      <g class="swapDown"><rect class="y" x="252" y="88" width="188" height="70" rx="6"/><path class="l" d="M270 114h110M270 134h70"/>
+        <path class="cur" d="M400 128l0 50 12-12 10 22 12-6-10-20 18-2z"/></g>
+    </svg>
+  </article>
+
+  <article class="panel p2">
+    <div>
+      <h3 data-k data-t="w2h">أتمتة الإجـراءات</h3>
+      <p data-t="w2p">أحوّل الخطوات المتكررة إلى إجراءات آلية: الموافقات تصل لصاحبها، والمهام تُسند وحدها، والإشعار يظهر في وقته.</p>
+    </div>
+    <svg viewBox="0 0 480 380" aria-hidden="true" class="conv">
+      <defs><g id="doc"><rect class="w" x="-52" y="-68" width="104" height="136" rx="6"/><path class="l" d="M-34 -44h68M-34 -24h68M-34 -4h40"/></g>
+      <g id="tick"><circle class="g" cx="20" cy="36" r="22"/><path class="lw" d="M10 36l8 8 13-16"/></g></defs>
+      <g class="docs">
+        <g class="d0"><use href="#doc"/></g>
+        <g class="d1"><use href="#doc"/></g>
+        <g class="d2"><use href="#doc"/><use href="#tick" class="pop"/></g>
+        <g class="d3"><use href="#doc"/><use href="#tick"/></g>
+      </g>
+      <rect class="n" x="-20" y="318" width="520" height="16"/>
+      <circle class="y" cx="60" cy="350" r="16"/><circle class="y" cx="180" cy="350" r="16"/><circle class="y" cx="300" cy="350" r="16"/><circle class="y" cx="420" cy="350" r="16"/>
+      <g class="stamp"><rect class="n" x="226" y="-90" width="28" height="140"/><path class="r" d="M196 50h88l10 44H186z"/><rect class="n" x="180" y="94" width="120" height="16" rx="4"/></g>
+      <g class="bell"><path class="y" d="M62 92c10-8 12-20 12-34a26 26 0 0 1 52 0c0 14 2 26 12 34z"/><path class="n" d="M90 98a10 10 0 0 0 20 0z"/></g>
+    </svg>
+  </article>
+
+
+  <article class="panel p3">
+    <div>
+      <h3 data-k data-t="w3h">تقـارير تُقرأ بسهـولة</h3>
+      <p data-t="w3p">أصمّم تقارير QWeb ومخرجات الطباعة وفق ما يحتاجه من يقرأها، من فاتورة العميل إلى ملخص الإدارة.</p>
+    </div>
+    <svg viewBox="0 0 480 380" aria-hidden="true">
+      <defs><clipPath id="slot"><rect x="0" y="72" width="480" height="308"/></clipPath></defs>
+      <g clip-path="url(#slot)"><g class="page">
+        <rect class="w" x="110" y="40" width="260" height="312"/>
+        <rect class="b" x="134" y="98" width="86" height="26"/><path class="l" d="M300 104h46M300 120h46"/>
+        <g class="bars"><rect class="o" x="138" y="156" width="34" height="84"/><rect class="r" x="182" y="186" width="34" height="54"/><rect class="y" x="226" y="140" width="34" height="100"/><rect class="g" x="270" y="172" width="34" height="68"/><rect class="b" x="314" y="150" width="34" height="90"/></g>
+        <path class="l" d="M130 242h222M134 272h212M134 296h212M134 320h130"/>
+      </g></g>
+      <path class="n" d="M60 22h360l22 50H38z"/><rect class="w" x="84" y="66" width="312" height="10"/><circle class="g" cx="400" cy="44" r="8"/>
+    </svg>
+  </article>
+</section>
+
+<!-- المسيرة: مسار ملاحة -->
+<section class="route" id="route">
+  <h2 data-k data-t="hRoute">من هندسسة المـلاحة إلى أنظمة الشـركات</h2>
+  <div class="map" id="map">
+    <svg id="mapSvg" aria-hidden="true"></svg>
+    <ol id="stops"></ol>
+  </div>
+</section>
+
+<!-- تواصل: كل رابط على وتر -->
+<section class="contact" id="contact">
+  <div class="cHead">
+    <h2 data-k data-t="hCon">لديك مشـروع أو فرصـة؟</h2>
+    <p data-t="pCon">يسعدني أن أسمع عنها. اختر الطريقة الأسهل لك.</p>
+  </div>
+  <ul class="strings" id="strings">
+    <li><a href="mailto:alimuhsin1100@gmail.com"><span data-t="cMail">البريد الإلكتروني</span><bdi>alimuhsin1100@gmail.com</bdi></a><button type="button" id="copy">نسخ</button></li>
+    <li><a href="https://wa.me/9647513340634" target="_blank" rel="noopener"><span data-t="cWa">واتساب</span><bdi>+964 751 334 0634</bdi></a></li>
+    <li><a href="tel:+9647709497592"><span data-t="cTel">الهاتف</span><bdi>0770 949 7592</bdi></a></li>
+    <li><a href="https://www.linkedin.com/in/ali-mohsin-69566521a/" target="_blank" rel="noopener"><span data-t="cIn">لينكدإن</span><bdi>ali-mohsin-69566521a</bdi></a></li>
+    <li><a href="https://www.instagram.com/ali.mohsin1/" target="_blank" rel="noopener"><span data-t="cIg">إنستغرام</span><bdi>@ali.mohsin1</bdi></a></li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <span data-t="foot">© 2026 علي محسن، بغداد</span>
+  <a href="#top" data-t="up">العودة إلى الأعلى</a>
+</footer>
+
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+<script src="js/main.js"></
