@@ -1,5 +1,4 @@
 'use strict';
-use
 /* ───────── المسيرة ───────── */
 const map = $('#map'), mapSvg = $('#mapSvg'), stops = $('#stops');
 let track = null, trackLen = 0, dots = [], arrow = null, mapH = 0;
